@@ -1,0 +1,11 @@
+
+
+* Estáticas (HTML Básico, y estático. Los cambios no son frecuentes. Pueden usarse CMS)
+https://agavenectarsweetener.com/
+https://colegihum.mx/   (Es un sitio muy básico hecho en Wordpress)
+https://globalcapo.com/
+		
+* Contenido (Blogs, páginas de Noticias, tiendas, etc. CMS.)
+		i. https://www.elfinanciero.com.mx/
+		ii. https://cnnespanol.cnn.com/
+		iii. https://www.shoprootscience.com/ (Tienda hecha en Wordpress y WooCommerce)
